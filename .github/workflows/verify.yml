@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: solana-developers/github-actions/setup-all@e6ed2eb93c55eca911dbc711fb08683b42926a28 # v0.2.15
+      - uses: solana-developers/github-actions/setup-all@8212a4f3538d5394739ed89d9f381f04da5692af # v0.2.17
         with:
           solana_version: "4.3.2"
           verify_version: "0.5.2"
