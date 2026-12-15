@@ -19,16 +19,16 @@
     "build:program": "NO_DNA=1 anchor build && pnpm generate && pnpm build:sdk"
   },
   "devDependencies": {
-    "@codama/nodes-from-anchor": "^1.5.6",
-    "@codama/renderers-js": "^2.7.0",
+    "@codama/nodes-from-anchor": "^1.5.7",
+    "@codama/renderers-js": "^2.9.1",
     "@eslint/js": "10.0.1",
-    "codama": "^1.11.0",
-    "eslint": "10.13.0",
-    "eslint-config-prettier": "10.1.8",
-    "globals": "17.13.0",
-    "prettier": "^3.9.10",
+    "codama": "^1.11.1",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "globals": "17.15.0",
+    "prettier": "^3.10.2",
     "typescript": "catalog:",
-    "typescript-eslint": "8.71.2"
+    "typescript-eslint": "8.75.0"
   },
   "packageManager": "pnpm@11.9.0",
   "engines": {
